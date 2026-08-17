@@ -1,0 +1,119 @@
+time,alert_id,region,branch,alert_type,severity,status,amount_sgd
+2026-08-14T10:00:00Z,FRD-20260814-0001,East,Bedok,Duplicate Transaction,Low,False Positive,93.34
+2026-08-14T10:00:00Z,FRD-20260814-0002,Central,Orchard,Unusual Transfer,Low,Open,1213.92
+2026-08-14T10:15:00Z,FRD-20260814-0003,Central,Marina Bay,Velocity Breach,High,Resolved,1631.36
+2026-08-14T10:15:00Z,FRD-20260814-0004,North,Woodlands,Unusual Transfer,Critical,False Positive,520.57
+2026-08-14T10:15:00Z,FRD-20260814-0005,Central,Orchard,Account Takeover,Medium,False Positive,866.49
+2026-08-14T10:30:00Z,FRD-20260814-0006,East,Tampines,Unusual Transfer,High,Investigating,457.37
+2026-08-14T10:30:00Z,FRD-20260814-0007,East,Bedok,Account Takeover,High,Open,244.51
+2026-08-14T10:30:00Z,FRD-20260814-0008,East,Tampines,Unusual Transfer,Medium,False Positive,2263.35
+2026-08-14T11:15:00Z,FRD-20260814-0009,West,Clementi,Unusual Transfer,Low,Resolved,85.56
+2026-08-14T11:15:00Z,FRD-20260814-0010,Central,Orchard,Geo Anomaly,High,False Positive,1703.84
+2026-08-14T11:15:00Z,FRD-20260814-0011,Central,Raffles Place,Velocity Breach,Low,Open,27602.88
+2026-08-14T11:30:00Z,FRD-20260814-0012,East,Tampines,Card Skimming,Critical,Open,1909.27
+2026-08-14T11:30:00Z,FRD-20260814-0013,Central,Orchard,Account Takeover,Low,Resolved,1275.32
+2026-08-14T11:30:00Z,FRD-20260814-0014,Central,Orchard,Velocity Breach,High,False Positive,6612.67
+2026-08-14T11:45:00Z,FRD-20260814-0015,East,Changi Airport,Velocity Breach,Medium,Resolved,452.39
+2026-08-14T11:45:00Z,FRD-20260814-0016,West,Jurong East,Duplicate Transaction,Low,Investigating,951.72
+2026-08-14T12:00:00Z,FRD-20260814-0017,Central,Orchard,Account Takeover,Critical,Resolved,1026.76
+2026-08-14T12:15:00Z,FRD-20260814-0018,East,Bedok,Card Skimming,Medium,Resolved,8442.72
+2026-08-14T12:15:00Z,FRD-20260814-0019,Central,Orchard,Unusual Transfer,Medium,Open,933.13
+2026-08-14T12:30:00Z,FRD-20260814-0020,North,Yishun,Unusual Transfer,Low,Investigating,1955.10
+2026-08-14T12:30:00Z,FRD-20260814-0021,West,Jurong East,Unusual Transfer,Medium,Resolved,2153.41
+2026-08-14T12:30:00Z,FRD-20260814-0022,North,Woodlands,Account Takeover,Low,Resolved,1209.08
+2026-08-14T12:45:00Z,FRD-20260814-0023,North,Sembawang,Geo Anomaly,Medium,Resolved,108.68
+2026-08-14T12:45:00Z,FRD-20260814-0024,East,Tampines,Velocity Breach,Low,Resolved,7582.45
+2026-08-14T12:45:00Z,FRD-20260814-0025,North,Woodlands,Unusual Transfer,Medium,Resolved,255.01
+2026-08-14T13:00:00Z,FRD-20260814-0026,West,Bukit Batok,Unusual Transfer,High,Resolved,2840.37
+2026-08-14T13:00:00Z,FRD-20260814-0027,North,Yishun,Unusual Transfer,High,Open,954.09
+2026-08-14T13:00:00Z,FRD-20260814-0028,East,Bedok,Card Skimming,Critical,Resolved,3135.20
+2026-08-14T13:30:00Z,FRD-20260814-0029,North,Yishun,Account Takeover,High,Open,592.50
+2026-08-14T14:45:00Z,FRD-20260814-0030,Central,Raffles Place,Unusual Transfer,Medium,Resolved,11819.75
+2026-08-14T14:45:00Z,FRD-20260814-0031,Central,Marina Bay,Account Takeover,High,Resolved,994.45
+2026-08-14T16:00:00Z,FRD-20260814-0032,North,Sembawang,Geo Anomaly,Medium,Investigating,1944.14
+2026-08-14T16:15:00Z,FRD-20260814-0033,Central,Orchard,Unusual Transfer,Low,Open,104.60
+2026-08-14T16:15:00Z,FRD-20260814-0034,Central,Orchard,Duplicate Transaction,Low,Investigating,4764.72
+2026-08-14T18:00:00Z,FRD-20260814-0035,East,Tampines,Duplicate Transaction,High,Open,243.06
+2026-08-14T18:00:00Z,FRD-20260814-0036,East,Tampines,Unusual Transfer,Medium,Open,367.13
+2026-08-14T19:00:00Z,FRD-20260814-0037,East,Tampines,Account Takeover,Low,False Positive,3909.62
+2026-08-14T19:00:00Z,FRD-20260814-0038,West,Jurong East,Card Skimming,Low,Open,436.73
+2026-08-14T19:15:00Z,FRD-20260814-0039,East,Tampines,Unusual Transfer,High,False Positive,143.75
+2026-08-14T19:45:00Z,FRD-20260814-0040,East,Changi Airport,Duplicate Transaction,Medium,Investigating,11639.44
+2026-08-14T21:15:00Z,FRD-20260814-0041,West,Clementi,Velocity Breach,High,False Positive,328.52
+2026-08-14T22:15:00Z,FRD-20260814-0042,East,Bedok,Velocity Breach,Critical,Resolved,677.73
+2026-08-14T23:00:00Z,FRD-20260814-0043,Central,Raffles Place,Account Takeover,Low,False Positive,1569.43
+2026-08-14T23:30:00Z,FRD-20260814-0044,East,Tampines,Account Takeover,Medium,Resolved,2395.36
+2026-08-14T23:45:00Z,FRD-20260814-0045,Central,Raffles Place,Geo Anomaly,Medium,Open,802.57
+2026-08-14T23:45:00Z,FRD-20260814-0046,Central,Orchard,Velocity Breach,Low,Open,432.00
+2026-08-15T00:00:00Z,FRD-20260815-0047,East,Tampines,Card Skimming,Low,Open,4943.94
+2026-08-15T00:15:00Z,FRD-20260815-0048,North,Yishun,Velocity Breach,Low,Resolved,154.01
+2026-08-15T00:30:00Z,FRD-20260815-0049,East,Tampines,Duplicate Transaction,Medium,Open,1405.14
+2026-08-15T00:30:00Z,FRD-20260815-0050,Central,Orchard,Unusual Transfer,Low,False Positive,342.88
+2026-08-15T00:30:00Z,FRD-20260815-0051,Central,Raffles Place,Card Skimming,High,Open,301.50
+2026-08-15T00:30:00Z,FRD-20260815-0052,West,Jurong East,Card Skimming,Critical,Investigating,255.22
+2026-08-15T00:45:00Z,FRD-20260815-0053,West,Jurong East,Card Skimming,Critical,Open,3631.47
+2026-08-15T00:45:00Z,FRD-20260815-0054,West,Jurong East,Card Skimming,High,Open,1061.73
+2026-08-15T00:45:00Z,FRD-20260815-0055,West,Jurong East,Card Skimming,Critical,Investigating,607.74
+2026-08-15T01:00:00Z,FRD-20260815-0056,West,Jurong East,Card Skimming,Critical,Investigating,619.54
+2026-08-15T01:15:00Z,FRD-20260815-0057,West,Jurong East,Geo Anomaly,Low,Open,1073.70
+2026-08-15T01:15:00Z,FRD-20260815-0058,Central,Raffles Place,Geo Anomaly,Low,Resolved,574.49
+2026-08-15T01:15:00Z,FRD-20260815-0059,West,Jurong East,Card Skimming,Critical,Open,3316.45
+2026-08-15T01:15:00Z,FRD-20260815-0060,West,Jurong East,Card Skimming,Critical,Investigating,7825.01
+2026-08-15T01:15:00Z,FRD-20260815-0061,West,Jurong East,Card Skimming,High,Open,1383.02
+2026-08-15T01:30:00Z,FRD-20260815-0062,West,Jurong East,Card Skimming,Critical,Investigating,319.11
+2026-08-15T01:30:00Z,FRD-20260815-0063,West,Jurong East,Card Skimming,High,Investigating,741.07
+2026-08-15T01:30:00Z,FRD-20260815-0064,West,Jurong East,Card Skimming,Critical,Investigating,931.83
+2026-08-15T01:45:00Z,FRD-20260815-0065,West,Jurong East,Card Skimming,High,Open,1339.95
+2026-08-15T02:00:00Z,FRD-20260815-0066,Central,Orchard,Velocity Breach,High,Open,424.27
+2026-08-15T02:00:00Z,FRD-20260815-0067,West,Jurong East,Card Skimming,Critical,Investigating,1107.09
+2026-08-15T02:15:00Z,FRD-20260815-0068,North,Sembawang,Account Takeover,Critical,Investigating,687.38
+2026-08-15T02:15:00Z,FRD-20260815-0069,West,Jurong East,Card Skimming,Critical,Open,2093.49
+2026-08-15T02:15:00Z,FRD-20260815-0070,West,Jurong East,Card Skimming,High,Open,1171.17
+2026-08-15T02:15:00Z,FRD-20260815-0071,West,Jurong East,Card Skimming,High,Investigating,2004.05
+2026-08-15T02:30:00Z,FRD-20260815-0072,North,Sembawang,Unusual Transfer,Low,Resolved,1982.44
+2026-08-15T02:30:00Z,FRD-20260815-0073,West,Jurong East,Card Skimming,Critical,Investigating,3904.85
+2026-08-15T02:45:00Z,FRD-20260815-0074,North,Yishun,Unusual Transfer,Medium,Resolved,2528.01
+2026-08-15T02:45:00Z,FRD-20260815-0075,West,Clementi,Velocity Breach,Critical,Open,2370.40
+2026-08-15T02:45:00Z,FRD-20260815-0076,West,Jurong East,Card Skimming,Critical,Open,3830.54
+2026-08-15T03:00:00Z,FRD-20260815-0077,Central,Raffles Place,Geo Anomaly,Medium,Investigating,797.90
+2026-08-15T03:00:00Z,FRD-20260815-0078,Central,Raffles Place,Card Skimming,Medium,Resolved,92.47
+2026-08-15T03:15:00Z,FRD-20260815-0079,North,Yishun,Velocity Breach,High,Resolved,686.50
+2026-08-15T03:30:00Z,FRD-20260815-0080,Central,Marina Bay,Account Takeover,High,Investigating,140.38
+2026-08-15T04:00:00Z,FRD-20260815-0081,West,Bukit Batok,Duplicate Transaction,Medium,Investigating,353.66
+2026-08-15T04:00:00Z,FRD-20260815-0082,East,Tampines,Unusual Transfer,Medium,False Positive,2167.27
+2026-08-15T04:15:00Z,FRD-20260815-0083,Central,Orchard,Card Skimming,High,Resolved,314.14
+2026-08-15T04:30:00Z,FRD-20260815-0084,Central,Orchard,Duplicate Transaction,Low,Open,217.59
+2026-08-15T04:30:00Z,FRD-20260815-0085,East,Tampines,Velocity Breach,Critical,Investigating,21.97
+2026-08-15T05:00:00Z,FRD-20260815-0086,East,Tampines,Geo Anomaly,Low,Open,343.32
+2026-08-15T05:15:00Z,FRD-20260815-0087,Central,Marina Bay,Duplicate Transaction,Medium,False Positive,458.63
+2026-08-15T05:15:00Z,FRD-20260815-0088,Central,Orchard,Unusual Transfer,High,Resolved,3896.84
+2026-08-15T05:30:00Z,FRD-20260815-0089,North,Sembawang,Geo Anomaly,Medium,Open,240.38
+2026-08-15T05:30:00Z,FRD-20260815-0090,Central,Marina Bay,Velocity Breach,Medium,Open,4411.62
+2026-08-15T05:45:00Z,FRD-20260815-0091,West,Clementi,Account Takeover,Low,Investigating,149.19
+2026-08-15T05:45:00Z,FRD-20260815-0092,Central,Raffles Place,Velocity Breach,High,Resolved,649.48
+2026-08-15T06:00:00Z,FRD-20260815-0093,West,Clementi,Velocity Breach,High,Resolved,1809.93
+2026-08-15T06:15:00Z,FRD-20260815-0094,East,Tampines,Account Takeover,Medium,Open,323.13
+2026-08-15T06:30:00Z,FRD-20260815-0095,Central,Marina Bay,Geo Anomaly,High,Resolved,5889.58
+2026-08-15T06:30:00Z,FRD-20260815-0096,Central,Orchard,Duplicate Transaction,Critical,Open,3946.47
+2026-08-15T06:45:00Z,FRD-20260815-0097,Central,Marina Bay,Velocity Breach,Medium,Resolved,130.88
+2026-08-15T07:00:00Z,FRD-20260815-0098,West,Clementi,Velocity Breach,Low,False Positive,1600.15
+2026-08-15T07:15:00Z,FRD-20260815-0099,Central,Orchard,Card Skimming,Low,Investigating,43.49
+2026-08-15T07:30:00Z,FRD-20260815-0100,Central,Orchard,Velocity Breach,High,Investigating,1346.92
+2026-08-15T07:45:00Z,FRD-20260815-0101,East,Bedok,Account Takeover,Low,Resolved,364.35
+2026-08-15T07:45:00Z,FRD-20260815-0102,Central,Raffles Place,Card Skimming,Medium,Investigating,2862.02
+2026-08-15T08:00:00Z,FRD-20260815-0103,West,Bukit Batok,Account Takeover,Low,Resolved,1283.70
+2026-08-15T08:00:00Z,FRD-20260815-0104,Central,Marina Bay,Card Skimming,Critical,Investigating,152.88
+2026-08-15T08:15:00Z,FRD-20260815-0105,Central,Marina Bay,Duplicate Transaction,High,False Positive,2397.51
+2026-08-15T08:30:00Z,FRD-20260815-0106,West,Bukit Batok,Duplicate Transaction,Low,Open,110.24
+2026-08-15T08:30:00Z,FRD-20260815-0107,East,Tampines,Duplicate Transaction,Low,Open,159.18
+2026-08-15T08:30:00Z,FRD-20260815-0108,East,Tampines,Card Skimming,Medium,Open,76.24
+2026-08-15T08:45:00Z,FRD-20260815-0109,North,Sembawang,Card Skimming,High,Investigating,437.08
+2026-08-15T09:00:00Z,FRD-20260815-0110,North,Yishun,Geo Anomaly,High,False Positive,725.05
+2026-08-15T09:00:00Z,FRD-20260815-0111,North,Woodlands,Duplicate Transaction,Low,Open,1747.95
+2026-08-15T09:15:00Z,FRD-20260815-0112,Central,Raffles Place,Velocity Breach,Low,Open,1280.12
+2026-08-15T09:15:00Z,FRD-20260815-0113,West,Bukit Batok,Velocity Breach,Medium,Open,800.00
+2026-08-15T09:30:00Z,FRD-20260815-0114,West,Clementi,Duplicate Transaction,Medium,Open,2776.25
+2026-08-15T09:30:00Z,FRD-20260815-0115,Central,Orchard,Velocity Breach,Medium,Resolved,755.38
+2026-08-15T09:45:00Z,FRD-20260815-0116,Central,Marina Bay,Card Skimming,High,Investigating,1410.22
+2026-08-15T09:45:00Z,FRD-20260815-0117,Central,Raffles Place,Velocity Breach,Low,Resolved,52.11
+2026-08-15T09:45:00Z,FRD-20260815-0118,Central,Marina Bay,Account Takeover,Low,Resolved,802.70
